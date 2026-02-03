@@ -58,7 +58,7 @@ router.post("/contract-risk", async (req, res) => {
 
   try {
     const response = await axios.post(
-      "http://127.0.0.1:8000/analyze-contract",
+      "https://contract-risk-bot-a1vl.onrender.com/analyze-contract",
       { text: contractText }
     );
 
